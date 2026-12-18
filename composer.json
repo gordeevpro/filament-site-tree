@@ -1,0 +1,52 @@
+{
+    "name": "gordeevpro/filament-site-tree",
+    "description": "Drag-and-drop nested site structure, header/footer menu toggles, search indexing switches, and cached frontend menus for Filament 5.",
+    "keywords": [
+        "laravel",
+        "filament",
+        "filamentphp",
+        "filament-plugin",
+        "navigation",
+        "menu-builder",
+        "site-tree",
+        "tree"
+    ],
+    "homepage": "https://github.com/gordeevpro/filament-site-tree",
+    "type": "library",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "Gordeev.Pro",
+            "email": "hello@gordeev.pro",
+            "homepage": "https://gordeev.pro",
+            "role": "Top-Tier Laravel, Livewire & Filament Engineering & Design Studio"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/gordeevpro/filament-site-tree/issues",
+        "source": "https://github.com/gordeevpro/filament-site-tree"
+    },
+    "funding": [
+        {
+            "type": "custom",
+            "url": "https://boosty.to/gordeevpro"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^12.0|^13.0",
+        "filament/filament": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "GordeevPro\\FilamentSiteTree\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GordeevPro\\FilamentSiteTree\\SiteTreeServiceProvider"
+            ]
+        }
+    }
+}

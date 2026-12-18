@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
+        with:
+          php-version: '8.4'
+          tools: composer:v2
+      - run: composer validate --strict --no-plugins
+      - run: find src -name '*.php' -print0 | xargs -0 -n 1 php -l
+      - run: test -s README.md
+      - run: test -s LICENSE.md
+      - run: test -s NOTICE
