@@ -23,5 +23,6 @@ jobs:
       - run: composer validate --strict --no-plugins
       - run: find src -name '*.php' -print0 | xargs -0 -n 1 php -l
       - run: test -s README.md
+      - run: test -s CHANGELOG.md
       - run: test -s LICENSE.md
       - run: test -s NOTICE
